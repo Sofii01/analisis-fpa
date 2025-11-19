@@ -25,7 +25,7 @@ public class FpaController {
         this.fpaService = fpaService;
     }
 
-    @PostMapping("/calcular")
+    @PostMapping("/calculate")
     public ResponseEntity<?> calcularPuntosFuncion(@Validated  @RequestBody UserStoriesRequestDto requestDto) {
         try {
             List<String> userStories = requestDto.getUser_stories();
